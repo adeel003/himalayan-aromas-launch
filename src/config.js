@@ -1,7 +1,7 @@
 const config = {
   // ── Launch Date ──────────────────────────────────────────────────────────────
   // Edit this ISO string to set the countdown target date/time
-  launchDate: '2025-09-01T00:00:00',
+  launchDate: '2026-06-30T20:00:00+03:00',
 
   // ── Brand Text ───────────────────────────────────────────────────────────────
   brand: {
