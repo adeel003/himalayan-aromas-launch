@@ -1,0 +1,88 @@
+.countdown {
+  padding: 5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, #061a10 0%, #0a1e0d 100%);
+}
+
+.countdown-eyebrow {
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 0.68rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: #c9a84c;
+  margin-bottom: 2.5rem;
+}
+
+.countdown-timer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: clamp(70px, 18vw, 120px);
+}
+
+.countdown-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(3rem, 10vw, 6rem);
+  color: #f5f0e8;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.countdown-label {
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 0.62rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(201, 168, 76, 0.75);
+  margin-top: 0.6rem;
+}
+
+.countdown-sep {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(2rem, 6vw, 4rem);
+  color: rgba(201, 168, 76, 0.35);
+  line-height: 1;
+  padding: 0 0.25rem;
+  align-self: flex-start;
+  margin-top: 0.1em;
+}
+
+.countdown-rule {
+  width: 200px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.35), transparent);
+  margin-top: 3rem;
+}
+
+.countdown-begun {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1.5rem;
+  color: #e8d5a3;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 400px) {
+  .countdown-timer {
+    gap: 0.5rem;
+  }
+
+  .countdown-sep {
+    display: none;
+  }
+}
